@@ -1,0 +1,8 @@
+ultralytics==8.4.244
+numpy
+pandas
+matplotlib
+opencv-python
+PyYAML
+jupyterlab
+kaggle

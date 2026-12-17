@@ -1,0 +1,15 @@
+# Dataset images and labels
+/data/
+
+# Training runs and temporary local config
+/runs/
+/data_local.yaml
+/backup/
+/backup_before_clipping/
+
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
