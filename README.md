@@ -14,7 +14,7 @@ A computer-vision project that detects **smoke** and **fire** in images with a f
 
 ## Dataset
 
-The project uses the [Smoke and Fire Detection Cleaned Dataset on Kaggle](https://www.kaggle.com/datasets/miqayelpetrosyann/smoke-and-fire-detection-cleaned-dataset).
+The dataset contains two classes, smoke and fire, across 21,527 images. Its train, validation, and test splits contain 14,122, 3,099, and 4,306 images, respectively.
 
 | Split | Images |
 |---|---:|
@@ -23,7 +23,7 @@ The project uses the [Smoke and Fire Detection Cleaned Dataset on Kaggle](https:
 | Test | 4,306 |
 | **Total** | **21,527** |
 
-The two classes are smoke and fire. Dataset images are intentionally excluded from this GitHub repository because the local dataset is about 3 GB. Download it from Kaggle and arrange it as follows:
+Dataset images are intentionally excluded from this GitHub repository because the local dataset is about 3 GB. Place the files in the following structure:
 
 ~~~text
 data/
@@ -50,11 +50,7 @@ A separate local run-configuration file records a 20-epoch, full-data CPU run at
 
 1. Create and activate a Python environment.
 2. Install dependencies with pip install -r requirements.txt.
-3. Configure the Kaggle CLI, then download the dataset with the command below. If the archive extracts into a nested folder, move train, val, and test under data/.
-~~~shell
-kaggle datasets download -d miqayelpetrosyann/smoke-and-fire-detection-cleaned-dataset --unzip -p data
-~~~
-
+3. Place the dataset in the data/ folder using the structure shown above. Each split should contain images/ and labels/ folders.
 4. Start Jupyter from the repository root and open smoke_fire_detection.ipynb.
 
 The notebook creates a machine-specific data_local.yaml from the local data/ directory. The checked-in data.yaml is a portable dataset configuration.
