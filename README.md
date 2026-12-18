@@ -2,8 +2,6 @@
 
 A computer-vision project that detects **smoke** and **fire** in images with a fine-tuned YOLO11n model. The notebook documents dataset checks, YOLO-format annotation cleanup, training, and visual comparison of predictions with ground-truth boxes.
 
-[Հայերեն տարբերակը](README.hy.md)
-
 ## Detection examples
 
 ![YOLO smoke and fire prediction examples](assets/prediction-grid.png)
