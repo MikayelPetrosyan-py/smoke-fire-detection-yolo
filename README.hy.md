@@ -14,7 +14,7 @@
 
 ## Տվյալաշար
 
-Օգտագործվել է [Kaggle-ի Smoke and Fire Detection Cleaned Dataset-ը](https://www.kaggle.com/datasets/miqayelpetrosyann/smoke-and-fire-detection-cleaned-dataset)։
+Տվյալաշարը ներառում է ծխի և կրակի 21,527 նկար։ Ուսուցման, վավերացման և թեստի բաժիններում կա համապատասխանաբար 14,122, 3,099 և 4,306 նկար։
 
 | Բաժին | Նկարների քանակ |
 |---|---:|
@@ -23,7 +23,7 @@
 | Թեստ | 4,306 |
 | **Ընդամենը** | **21,527** |
 
-Դասերն են smoke և fire։ Տվյալաշարի նկարները GitHub-ում չեն ներառվում, քանի որ տեղային տվյալաշարը մոտ 3 ԳԲ է։ Ներբեռնեք այն Kaggle-ից և դասավորեք հետևյալ ձևով.
+Տվյալաշարի նկարները GitHub-ում չեն ներառվում, քանի որ տեղային տվյալաշարը մոտ 3 ԳԲ է։ Տեղադրեք ֆայլերը հետևյալ կառուցվածքով.
 
 ~~~text
 data/
@@ -50,11 +50,7 @@ Notebook-ը բեռնում է նախապես ուսուցված **YOLO11n** մո
 
 1. Ստեղծեք և ակտիվացրեք Python միջավայր։
 2. Տեղադրեք կախվածությունները pip install -r requirements.txt հրամանով։
-3. Կարգավորեք Kaggle CLI-ն և ներբեռնեք տվյալաշարը հետևյալ հրամանով։ Եթե ֆայլերը ներբեռնվեն ենթապանակի մեջ, տեղափոխեք train, val, test պանակները data/-ի տակ։
-~~~shell
-kaggle datasets download -d miqayelpetrosyann/smoke-and-fire-detection-cleaned-dataset --unzip -p data
-~~~
-
+3. Տեղադրեք տվյալաշարը data/ պանակում՝ վերևում նշված կառուցվածքով։ Յուրաքանչյուր բաժնում պահեք images/ և labels/ պանակները։
 4. Repository-ի root պանակից գործարկեք Jupyter-ը և բացեք smoke_fire_detection.ipynb։
 
 Notebook-ը տեղային data/ պանակից ստեղծում է համակարգչին համապատասխան data_local.yaml ֆայլը։ Repository-ում ներառված data.yaml-ը տեղափոխելի օրինակային կարգավորում է։
